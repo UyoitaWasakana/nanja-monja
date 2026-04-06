@@ -1,0 +1,92 @@
+body {
+    background-color: #2c3e50;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Helvetica', sans-serif;
+    overflow-x: hidden;
+    user-select: none;
+}
+
+.game-screen {
+    width: 98%;
+    max-width: 1400px;
+    padding: 20px 0;
+}
+
+.board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.slot {
+    width: 200px; /* 6人並べるため少しスリムに調整 */
+    height: 280px;
+    border: 2px dashed rgba(255,255,255,0.2);
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.label {
+    position: absolute;
+    top: -30px;
+    color: #ecf0f1;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.card-back {
+    width: 100%; height: 100%;
+    background-image: url('images/image_0.png');
+    background-size: cover; border: 4px solid white; border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+}
+
+.card-front {
+    width: 100%; height: 100%;
+    background-size: contain; background-repeat: no-repeat;
+    background-position: center; background-color: white;
+    border: 4px solid #333; border-radius: 15px;
+    cursor: grab; position: absolute;
+    transition: transform 0.2s, filter 0.3s;
+}
+
+.history-card { filter: grayscale(70%) brightness(50%); }
+
+/* プレイヤーコンテナ：6人横並び */
+.players-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.player-box {
+    width: 120px;
+    padding: 10px 5px;
+    border-radius: 10px;
+    text-align: center;
+    background: rgba(255,255,255,0.9);
+}
+
+.player-box.drag-over { background: #fff; transform: scale(1.05); }
+
+/* 6色の枠線設定 */
+.c-red { border: 5px solid #ff4d4d; }
+.c-orange { border: 5px solid #ff944d; }
+.c-yellow { border: 5px solid #ffd11a; }
+.c-green { border: 5px solid #4dff88; }
+.c-blue { border: 5px solid #4d94ff; }
+.c-indigo { border: 5px solid #4b0082; }
+
+.name { font-size: 14px; font-weight: bold; color: #333; }
+.score { font-size: 20px; font-weight: bold; margin-top: 5px; color: #333; }

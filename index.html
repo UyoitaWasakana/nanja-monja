@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ナンジャモンジャ ver.1.0.3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-screen">
+        <div class="board">
+            <div id="new-card-area" class="slot">
+                <span class="label">Now open</span>
+            </div>
+
+            <div id="main-deck" class="slot deck">
+                <div class="card-back">山札</div>
+            </div>
+
+            <div id="history-area" class="slot">
+                <span class="label">So far</span>
+            </div>
+        </div>
+
+        <div class="players-container">
+            <div class="player-box c-red" id="player-0">
+                <span class="name">ゾウ</span>
+                <div class="score">Score: <span id="score-0">0</span></div>
+            </div>
+            <div class="player-box c-orange" id="player-1">
+                <span class="name">ライオン</span>
+                <div class="score">Score: <span id="score-1">0</span></div>
+            </div>
+            <div class="player-box c-yellow" id="player-2">
+                <span class="name">ウサギ</span>
+                <div class="score">Score: <span id="score-2">0</span></div>
+            </div>
+            <div class="player-box c-green" id="player-3">
+                <span class="name">リス</span>
+                <div class="score">Score: <span id="score-3">0</span></div>
+            </div>
+            <div class="player-box c-blue" id="player-4">
+                <span class="name">サイ</span>
+                <div class="score">Score: <span id="score-4">0</span></div>
+            </div>
+            <div class="player-box c-indigo" id="player-5">
+                <span class="name">ネコ</span>
+                <div class="score">Score: <span id="score-5">0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
